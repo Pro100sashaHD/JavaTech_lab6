@@ -1,0 +1,2 @@
+просмотр содержимого бд
+#docker exec filemanager-mysql mysql -u root -prootpassword filemanager_db -e "SELECT * FROM users;"
